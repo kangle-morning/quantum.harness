@@ -1,14 +1,23 @@
 # ed methodology references
 
-Generated 2026-06-20. Methodology references for the quantum many-body physics harness. Raw PDFs and extracted figures are local-only and gitignored.
+Generated 2026-07-26. Methodology references for the quantum many-body physics harness. Raw PDFs and extracted figures are local-only and gitignored.
 
 Search inside this dir with `rg --hidden -g '!.raw' "term" .knowledge/` (or `rg` from inside `.knowledge/` itself). The `.raw/` subdir holds the original PDFs / clones / HTML and is gitignored.
 
-## arXiv (5 entries)
+## arXiv (14 entries)
 
 | File | Title | Authors | Year | Venue | Full text |
 |---|---|---|---|---|:---:|
+| [2601.11806_any-local-hamiltonian-with-ferromagnetic-quantum-many-body-s.md](2601.11806_any-local-hamiltonian-with-ferromagnetic-quantum-many-body-s.md) | Any local Hamiltonian with ferromagnetic quantum many-body scars has a generalized Shiraishi-Mori form | Omiya, Keita | 2026 |  | ✅ |
 | [2505.02901_xdiag-exact-diagonalization-for-quantum-many-body-systems.md](2505.02901_xdiag-exact-diagonalization-for-quantum-many-body-systems.md) | XDiag: Exact diagonalization for quantum many-body systems | A. Wietek et al. | 2025 | SciPost Physics Codebases | ✅ |
+| [2401.10142_resource-theory-of-non-revivals-with-applications-to-quantum.md](2401.10142_resource-theory-of-non-revivals-with-applications-to-quantum.md) | Resource Theory of Non-Revivals with Applications to Quantum Many-Body Scars | Garcia, Roy J., Bu, Kaifeng, Chen, Liyuan, Graf, Anton M. | 2024 |  | ✅ |
+| [2304.08515_embedding-quantum-many-body-scars-into-decoherence-free-subs.md](2304.08515_embedding-quantum-many-body-scars-into-decoherence-free-subs.md) | Embedding Quantum Many-Body Scars into Decoherence-Free Subspaces. | Wang et al. | 2023 | Physical Review Letters | ✅ |
+| [2207.13521_entanglement-enhanced-metrology-with-quantum-many-body-scars.md](2207.13521_entanglement-enhanced-metrology-with-quantum-many-body-scars.md) | Entanglement enhanced metrology with quantum many-body scars | Dooley, Shane, Pappalardi, Silvia, Goold, John | 2022 | Physical review B | ✅ |
+| [2203.00658_quantum-many-body-scars-in-bipartite-rydberg-arrays-originat.md](2203.00658_quantum-many-body-scars-in-bipartite-rydberg-arrays-originat.md) | Quantum many-body scars in bipartite Rydberg arrays originating from hidden projector embedding | Omiya, Keita, M\\"uller, Markus | 2022 | Physical Review A | ✅ |
+| [2109.09724_extensive-multipartite-entanglement-from-su-2-quantum-many-b.md](2109.09724_extensive-multipartite-entanglement-from-su-2-quantum-many-b.md) | Extensive Multipartite Entanglement from su(2) Quantum Many-Body Scars. | Desaules et al. | 2021 | Physical Review Letters | ✅ |
+| [2004.13727_eta-pairing-in-hubbard-models-from-spectrum-generating-algeb.md](2004.13727_eta-pairing-in-hubbard-models-from-spectrum-generating-algeb.md) | Eta-Pairing in Hubbard Models: From Spectrum Generating Algebras to Quantum Many-Body Scars | Moudgalya, Sanjay, Regnault, Nicolas, Bernevig, B. Andrei | 2020 |  | ✅ |
+| [1812.05561_emergent-su-2-dynamics-and-perfect-quantum-many-body-scars.md](1812.05561_emergent-su-2-dynamics-and-perfect-quantum-many-body-scars.md) | Emergent SU(2) Dynamics and Perfect Quantum Many-Body Scars. | Choi et al. | 2019 | Physical Review Letters | ✅ |
+| [1711.03528_weak-ergodicity-breaking-from-quantum-many-body-scars.md](1711.03528_weak-ergodicity-breaking-from-quantum-many-body-scars.md) | Weak ergodicity breaking from quantum many-body scars | Turner et al. | 2018 | Nature Physics | ✅ |
 | [1703.03637_quantum-lattice-model-solver-h.md](1703.03637_quantum-lattice-model-solver-h.md) | Quantum lattice model solver HΦ | M. Kawamura et al. | 2017 | Computer Physics Communications | ✅ |
 | [1610.03042_quspin-a-python-package-for-dynamics-and-exact-diagonalisati.md](1610.03042_quspin-a-python-package-for-dynamics-and-exact-diagonalisati.md) | QuSpin: a Python Package for Dynamics and Exact Diagonalisation of Quantum Many Body Systems part I: spin chains | P. Weinberg, M. Bukov | 2016 | arXiv: Computational Physics | ✅ |
 | [1110.0573_qutip-an-open-source-python-framework-for-the-dynamics-of-op.md](1110.0573_qutip-an-open-source-python-framework-for-the-dynamics-of-op.md) | QuTiP: An open-source Python framework for the dynamics of open quantum systems | J. Johansson, P. Nation, F. Nori | 2011 | Computer Physics Communications | ✅ |
